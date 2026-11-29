@@ -1,5 +1,6 @@
 ﻿// Информационная система телефонной компании
 // Лабораторная работа №4
+// Вариант 26 — Телефонная компания
 using System;
 using System.Collections.Generic;
 
@@ -14,6 +15,7 @@ namespace TelephoneCompany
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("Вас приветствует телефонная компания!!");
             Console.ResetColor();
+            Console.WriteLine("----------------------------------------");
 
             var subscribers = new Dictionary<string, Subscriber>
             {
