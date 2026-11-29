@@ -1,4 +1,6 @@
-﻿using System;
+﻿// Информационная система телефонной компании
+// Лабораторная работа №4
+using System;
 using System.Collections.Generic;
 
 namespace TelephoneCompany
