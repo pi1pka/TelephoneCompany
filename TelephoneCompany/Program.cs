@@ -12,7 +12,7 @@ namespace TelephoneCompany
         {
             Console.Title = "Информационная система телефонной компании";
             Console.ForegroundColor = ConsoleColor.Cyan;
-            Console.WriteLine("Добро пожаловать в систему!");
+            Console.WriteLine("Главное меню телефонной компании");
             Console.ResetColor();
 
             var subscribers = new Dictionary<string, Subscriber>
