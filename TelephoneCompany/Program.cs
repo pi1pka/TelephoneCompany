@@ -15,6 +15,7 @@ namespace TelephoneCompany
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("Вас приветствует телефонная компания!!");
             Console.ResetColor();
+            Console.WriteLine("----------------------------------------");
 
             var subscribers = new Dictionary<string, Subscriber>
             {
