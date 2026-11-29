@@ -10,6 +10,11 @@ namespace TelephoneCompany
         // M1. Главный модуль
         static void Main()
         {
+            Console.Title = "Информационная система телефонной компании";
+            Console.ForegroundColor = ConsoleColor.Cyan;
+            Console.WriteLine("Добро пожаловать в систему!");
+            Console.ResetColor();
+
             var subscribers = new Dictionary<string, Subscriber>
             {
                 {
