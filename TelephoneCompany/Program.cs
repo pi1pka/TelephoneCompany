@@ -15,6 +15,7 @@ namespace TelephoneCompany
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("Вас приветствует телефонная компания!!");
             Console.ResetColor();
+            Console.WriteLine("Система управления абонентами и услугами связи");
             Console.WriteLine("----------------------------------------");
 
             var subscribers = new Dictionary<string, Subscriber>
